@@ -1,0 +1,16 @@
+{
+    "version":  1,
+    "target":  "index",
+    "baselineHash":  "8ba142ff47f2db48077c2c16efe3408609f3075cf8eb48e5f154e76e04a41027",
+    "baselineAt":  "2026-11-30T18:05:06.6370222-03:00",
+    "cursor":  0,
+    "pending":  false,
+    "versions":  [
+                     {
+                         "file":  "baseline.html",
+                         "hash":  "8ba142ff47f2db48077c2c16efe3408609f3075cf8eb48e5f154e76e04a41027",
+                         "at":  "2026-11-30T18:05:06.6370222-03:00",
+                         "label":  "Base confirmada"
+                     }
+                 ]
+}
