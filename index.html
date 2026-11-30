@@ -144,6 +144,7 @@ section{padding:48px 0}
     <div class="actions">
       <a class="btn primary" href="app/" target="_blank" rel="noopener">Abrir demonstração <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a class="btn ghost" href="#explorar">Ver o que explorar</a>
+        <button class="btn ghost" id="fsBtn" type="button" title="Ocupar a tela inteira do monitor">Tela cheia</button>
     </div>
     <div class="meta">
       <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg> Feito para celular</span>
@@ -247,6 +248,20 @@ section{padding:48px 0}
   var f=document.getElementById("demoFrame");
   f.addEventListener("load",function(){try{f.contentWindow.scrollTo(0,0)}catch(e){} if(!location.hash)setTimeout(function(){window.scrollTo(0,0)},150)});
   document.getElementById("reloadFrame").addEventListener("click",function(){f.src="app/device.html?r="+Date.now()+"#home";});
+})();
+</script>
+
+<script>
+(function(){
+  var b=document.getElementById('fsBtn'); if(!b) return;
+  b.addEventListener('click',function(){
+    if(document.fullscreenElement){ document.exitFullscreen(); return; }
+    var el=document.documentElement;
+    (el.requestFullscreen||el.webkitRequestFullscreen||function(){}).call(el);
+  });
+  document.addEventListener('fullscreenchange',function(){
+    b.textContent = document.fullscreenElement ? 'Sair da tela cheia' : 'Tela cheia';
+  });
 })();
 </script>
 </body></html>
