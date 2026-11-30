@@ -1,10 +1,20 @@
 # Central do Técnico (SGP) — demonstração web
 
-Versão navegável da interface do app, com dados **fictícios**, publicada para análise de UI/UX.
+Página de demonstração + app navegável, publicados no GitHub Pages:
 
-- Entre com **demo / demo** (qualquer senha funciona).
-- Tudo é local no navegador: nada é enviado para um SGP real.
-- Clientes, endereços, contratos e ordens são gerados para a demonstração.
-- O teste de velocidade e o mapa usam serviços públicos (Cloudflare e OpenStreetMap).
+- Vitrine: https://zth-fast.github.io/central-do-tecnico-demo/
+- App (tela cheia): https://zth-fast.github.io/central-do-tecnico-demo/app/
+- Login: **demo / demo** (qualquer senha entra)
 
-Gerado a partir da bancada de interface do projeto. Não é a build de produção.
+## Estrutura
+
+- `index.html` — página de apresentação com prévia interativa do app.
+- `app/` — a interface completa (HTML/JS) com `data/sgp-db.js` sanitizado.
+- `_apk/MaterialIcons-Regular.otf` — fonte de ícones usada pelo app.
+
+## Dados
+
+Clientes, endereços, contratos, credenciais e movimentações são **fictícios**, gerados para a demonstração.
+O app não se conecta a um SGP real e não envia dados para servidor. Mapa (OpenStreetMap) e teste de velocidade (Cloudflare) usam serviços públicos.
+
+Atalhos: `/app/#orders`, `#stock`, `#mapa`, `#speed`, `#changelog`.
