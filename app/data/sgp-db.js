@@ -20,7 +20,7 @@ window.SGP_DB = {
   ],
   "versao_sgp": "1.0.253",
   "total_os_disponiveis": 303,
-  "os_incluidas": 100,
+  "os_incluidas": 106,
   "lancamentos_incluidos": 170,
   "teste_os": 26123
  },
@@ -40,7 +40,7 @@ window.SGP_DB = {
   {
    "id": 7,
    "descricao": "TÉCNICO DEMO - CAIXA FIAT UNO PRETO",
-   "empresa_id": 12137,
+   "empresa_id": 1,
    "produtos": [
     {
      "id": 111,
@@ -237,7 +237,7 @@ window.SGP_DB = {
     {
      "id": 227,
      "codigo": "0638",
-     "descricao": "PLAQUETA DE IDENTIFICAÇÃO FAST (CABO AS)",
+     "descricao": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
      "quantidade": 6
     },
     {
@@ -570,7 +570,7 @@ window.SGP_DB = {
     "lat": -19.4652976,
     "lng": -42.5801741
    },
-   "plano": "FAST DIA DAS CRIANÇAS 500 MEGAS",
+   "plano": "DEMO DIA DAS CRIANÇAS 500 MEGAS",
    "plano_id": 108,
    "plano_download": "537600kbps",
    "plano_upload": "266240kbps",
@@ -670,7 +670,7 @@ window.SGP_DB = {
     "lat": -19.4131947,
     "lng": -42.5551627
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -828,7 +828,7 @@ window.SGP_DB = {
     "lat": -19.4732349,
     "lng": -42.4610135
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -1255,7 +1255,7 @@ window.SGP_DB = {
     "lat": -19.4621635,
     "lng": -42.5444253
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -1556,7 +1556,7 @@ window.SGP_DB = {
     "lat": -19.4543823,
     "lng": -42.5504645
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -1741,7 +1741,7 @@ window.SGP_DB = {
     "lat": -19.4687563,
     "lng": -42.5823103
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -1798,7 +1798,7 @@ window.SGP_DB = {
     "lat": -19.4554286,
     "lng": -42.521713
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -2026,7 +2026,7 @@ window.SGP_DB = {
     "lat": -19.4135052,
     "lng": -42.5463945
    },
-   "plano": "FAST 600 BLACK NOVEMBER - 2026",
+   "plano": "DEMO 600 BLACK NOVEMBER - 2026",
    "plano_id": 152,
    "plano_download": "675840kbps",
    "plano_upload": "337920kbps",
@@ -2824,7 +2824,7 @@ window.SGP_DB = {
     "lat": -19.459438,
     "lng": -42.5385892
    },
-   "plano": "FAST ESSENCIAL 400",
+   "plano": "DEMO ESSENCIAL 400",
    "plano_id": 107,
    "plano_download": "430080kbps",
    "plano_upload": "215040kbps",
@@ -2938,7 +2938,7 @@ window.SGP_DB = {
     "lat": -19.466070600000002,
     "lng": -42.5458331
    },
-   "plano": "FAST CASA CONECTADA 500",
+   "plano": "DEMO CASA CONECTADA 500",
    "plano_id": 104,
    "plano_download": "563200kbps",
    "plano_upload": "281600kbps",
@@ -3764,7 +3764,7 @@ window.SGP_DB = {
     "lat": -19.4368396,
     "lng": -42.545342399999996
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -3949,7 +3949,7 @@ window.SGP_DB = {
     "lat": -19.4147911,
     "lng": -42.5525525
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -4263,7 +4263,7 @@ window.SGP_DB = {
     "lat": -19.4597822,
     "lng": -42.5205533
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -4519,7 +4519,7 @@ window.SGP_DB = {
     "lat": -19.443943,
     "lng": -42.5937192
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -5031,7 +5031,7 @@ window.SGP_DB = {
     "lat": -19.4283174,
     "lng": -42.5523355
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -5316,7 +5316,7 @@ window.SGP_DB = {
     "lat": -19.476431299999998,
     "lng": -42.5243236
    },
-   "plano": "FAST  500 MEGAS",
+   "plano": "DEMO  500 MEGAS",
    "plano_id": 149,
    "plano_download": "563200kbps",
    "plano_upload": "281600kbps",
@@ -6147,7 +6147,7 @@ window.SGP_DB = {
     "lat": -19.4616471,
     "lng": -42.5813433
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -6394,7 +6394,7 @@ window.SGP_DB = {
    "lancamentos": [
     {
      "id": 26192,
-     "produto": "PLAQUETA DE IDENTIFICAÇÃO FAST (CABO AS)",
+     "produto": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
      "quantidade": 2,
      "tipo": "Comodato",
      "estornado": false,
@@ -6466,7 +6466,7 @@ window.SGP_DB = {
    "lancamentos": [
     {
      "id": 26189,
-     "produto": "PLAQUETA DE IDENTIFICAÇÃO FAST (CABO AS)",
+     "produto": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
      "quantidade": 1,
      "tipo": "Comodato",
      "estornado": false,
@@ -6534,7 +6534,7 @@ window.SGP_DB = {
     "lat": -19.4781349,
     "lng": -42.4652135
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
@@ -7367,7 +7367,7 @@ window.SGP_DB = {
    "lancamentos": [
     {
      "id": 26188,
-     "produto": "PLAQUETA DE IDENTIFICAÇÃO FAST (CABO AS)",
+     "produto": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
      "quantidade": 2,
      "tipo": "Comodato",
      "estornado": false,
@@ -7805,7 +7805,7 @@ window.SGP_DB = {
     "lat": -19.4119363,
     "lng": -42.5462089
    },
-   "plano": "FAST 550 NATAL 2025",
+   "plano": "DEMO 550 NATAL 2025",
    "plano_id": 118,
    "plano_download": "588800kbps",
    "plano_upload": "291840kbps",
@@ -8090,7 +8090,7 @@ window.SGP_DB = {
     "lat": -19.472919,
     "lng": -42.5302091
    },
-   "plano": "FAST ESSENCIAL 300",
+   "plano": "DEMO ESSENCIAL 300",
    "plano_id": 94,
    "plano_download": "322560kbps",
    "plano_upload": "271360kbps",
