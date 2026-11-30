@@ -237,7 +237,7 @@ window.SGP_DB = {
     {
      "id": 227,
      "codigo": "0638",
-     "descricao": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
+     "descricao": "PLAQUETA DE IDENTIFICAÇÃO (CABO AS)",
      "quantidade": 6
     },
     {
@@ -6394,7 +6394,7 @@ window.SGP_DB = {
    "lancamentos": [
     {
      "id": 26192,
-     "produto": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
+     "produto": "PLAQUETA DE IDENTIFICAÇÃO (CABO AS)",
      "quantidade": 2,
      "tipo": "Comodato",
      "estornado": false,
@@ -6466,7 +6466,7 @@ window.SGP_DB = {
    "lancamentos": [
     {
      "id": 26189,
-     "produto": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
+     "produto": "PLAQUETA DE IDENTIFICAÇÃO (CABO AS)",
      "quantidade": 1,
      "tipo": "Comodato",
      "estornado": false,
@@ -7367,7 +7367,7 @@ window.SGP_DB = {
    "lancamentos": [
     {
      "id": 26188,
-     "produto": "PLAQUETA DE IDENTIFICAÇÃO DEMO (CABO AS)",
+     "produto": "PLAQUETA DE IDENTIFICAÇÃO (CABO AS)",
      "quantidade": 2,
      "tipo": "Comodato",
      "estornado": false,
