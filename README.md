@@ -4,7 +4,7 @@ Vitrine + app navegável no GitHub Pages:
 
 - Apresentação: https://zth-fast.github.io/central-do-tecnico-demo/
 - App (tela cheia / monitor): https://zth-fast.github.io/central-do-tecnico-demo/app/
-- Login: **demo / demo** (qualquer senha entra)
+- Login: **teste / teste** (qualquer senha entra)
 
 ## Estrutura
 
@@ -15,6 +15,6 @@ Vitrine + app navegável no GitHub Pages:
 
 ## Dados
 
-Nomes de clientes, endereços, contratos, credenciais, movimentações e marca do provedor são **fictícios**. A cidade e os itens/quantidades de estoque foram mantidos. O app não se conecta a um SGP real e não envia dados para servidor; mapa (OpenStreetMap) e teste de velocidade (Cloudflare) usam serviços públicos.
+Usuário (`teste`), provedor (`TESTE PROVEDOR`), nomes de clientes, endereços, contratos, credenciais, movimentações e planos são **fictícios**. A cidade (Ipatinga/MG) e os itens/quantidades de estoque foram mantidos. O app não se conecta a um SGP real e não envia dados para servidor; mapa (OpenStreetMap) e teste de velocidade (Cloudflare) usam serviços públicos.
 
 Atalhos: `/app/#orders`, `#stock`, `#mapa`, `#speed`, `#changelog`.

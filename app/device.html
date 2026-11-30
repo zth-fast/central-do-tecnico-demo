@@ -696,18 +696,18 @@ body[data-tema="oled"] .hcard,body[data-tema="oled"] .hdata,body[data-tema="oled
   <div style="font-size:2.275rem;color:#98A1AC;margin-top:.35rem">Suporte em campo</div>
   <div class="lgcard">
     <div style="font-size:2.19rem;font-weight:700">Acesso do técnico</div>
-    <div style="font-size:2.1rem;color:#98A1AC;margin-top:.7rem">Use <b style="color:#EDEFF2">demo</b> / <b style="color:#EDEFF2">demo</b> para entrar.</div>
+    <div style="font-size:2.1rem;color:#98A1AC;margin-top:.7rem">Use <b style="color:#EDEFF2">teste</b> / <b style="color:#EDEFF2">teste</b> para entrar.</div>
     <div class="provrow" data-prov="1">
       <span style="color:#F97316;display:flex"><i class="mi" style="font-size:3.5rem;">&#xf062c;</i></span>
-      <span style="flex:1;min-width:0"><b style="font-size:2.36rem;display:block">PROVEDOR DEMO TELECOM</b>
-      <span style="font-size:2.01rem;color:#98A1AC">http://sgp.exemplo.com.br:8000</span></span>
+      <span style="flex:1;min-width:0"><b style="font-size:2.36rem;display:block">TESTE PROVEDOR</b>
+      <span style="font-size:2.01rem;color:#98A1AC">http://teste.exemplo.com.br:8000</span></span>
       <span style="color:#98A1AC;display:flex"><i class="mi" style="font-size:4.2rem;">&#xe246;</i></span>
     </div>
     <div class="lgfield"><label>Usuário</label>
-      <div class="lgin"><span class="lgi"><i class="mi" style="font-size:3.2rem;">&#xe497;</i></span><input id="user" value="demo" autocomplete="off"></div>
+      <div class="lgin"><span class="lgi"><i class="mi" style="font-size:3.2rem;">&#xe497;</i></span><input id="user" value="teste" autocomplete="off"></div>
     </div>
     <div class="lgfield"><label>Senha</label>
-      <div class="lgin"><span class="lgi"><i class="mi" style="font-size:3.2rem;">&#xe3b1;</i></span><input id="pass" type="password" value="demo"><span class="eye" id="eye"><i class="mi" style="font-size:3.2rem;">&#xf4a1;</i></span></div>
+      <div class="lgin"><span class="lgi"><i class="mi" style="font-size:3.2rem;">&#xe3b1;</i></span><input id="pass" type="password" value="teste"><span class="eye" id="eye"><i class="mi" style="font-size:3.2rem;">&#xf4a1;</i></span></div>
     </div>
     <div class="remember" id="remember"><span class="ckbox on" id="ck"><i class="mi" style="font-size:2.6rem;">&#xe156;</i></span><span>Salvar usuário e senha</span></div>
         <button class="btn btn-fill" id="entrar" style="width:100%;height:8.05rem;margin-top:1.75rem;font-size:2.8rem;font-weight:600">Acessar</button>
@@ -1003,7 +1003,7 @@ if(i===1){var aux=o.tecnicos_auxiliares||[];
 h+=bloco("Técnico responsável",o.tecnico_responsavel?pessoa(o.tecnico_responsavel,"Responsável pela OS",ico('user')):"<div class='vazio'>Nenhum técnico definido</div>");
 h+=bloco("Equipe de apoio",aux.length?aux.map(function(a){return pessoa(typeof a==='string'?a:(a.nome||a.username||""),"Auxiliar",ico('grp'))}).join(""):"<div class='vazio'>Nenhum técnico auxiliar nesta OS</div>");
 return h}
-if(i===2){return bloco("Grupo de trabalho","<div class='kv'><s>Provedor</s><b>"+esc((DB.meta&&DB.meta.provedor)||'PROVEDOR DEMO')+"</b></div><div class='kv'><s>POP</s><b>"+esc(o.contrato_pop||'—')+"</b></div><div class='kv'><s>Grupo</s><b>"+esc(((DB.usuario&&DB.usuario.grupos)||[]).join(', '))+"</b></div>")}
+if(i===2){return bloco("Grupo de trabalho","<div class='kv'><s>Provedor</s><b>"+esc((DB.meta&&DB.meta.provedor)||'TESTE PROVEDOR')+"</b></div><div class='kv'><s>POP</s><b>"+esc(o.contrato_pop||'—')+"</b></div><div class='kv'><s>Grupo</s><b>"+esc(((DB.usuario&&DB.usuario.grupos)||[]).join(', '))+"</b></div>")}
 if(i===3){var la=e.lat,ln=e.lng;
 if(!la||!ln)return "<div class='mapbox'>Esta OS não possui geolocalização.</div><div class='btnsec' data-maps='0'>Abrir no Google Maps</div>";
 return "<div class='mapbox'>"+esc(e.logradouro)+", "+esc(e.numero)+"<br>"+esc(e.bairro)+" · "+esc(e.cidade)+"/"+esc(e.uf)+"</div><div class='btnsec or' data-maps='1'>Abrir no Google Maps</div>"}
@@ -1081,7 +1081,7 @@ document.addEventListener('click',function(e){
 function qtdCls(n){return n>=10?'g':(n>=2?'a':'r')}
 function renderStock(){var est=DB.estoques||[],tot=0,np=0;
 est.forEach(function(e){e.produtos.forEach(function(p){tot+=p.quantidade;np++})});
-var h='<div class="summary"><div class="who">'+esc(String((DB.usuario&&DB.usuario.usuario)||'demo').toUpperCase())+'</div>';
+var h='<div class="summary"><div class="who">'+esc(String((DB.usuario&&DB.usuario.usuario)||'teste').toUpperCase())+'</div>';
 h+='<div class="big">'+tot+'<span>itens disponíveis</span></div>';
 h+='<div class="meta">'+np+' produtos · '+est.length+' estoque(s) liberado(s)</div></div>';
 h+='<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="stockQ" placeholder="Filtrar por código ou produto"></div>';
@@ -1106,8 +1106,8 @@ if(kind==='sobre'){h='<h3>Sobre</h3><div class="sbnm">Central do Técnico <span>
 '<div class="updbox"><div class="updt">Atualizações</div><div class="upds">Verifica as releases publicadas e instala a versão mais recente, removendo a instalada quando necessário.</div>'+
 '<button class="updbtn" data-update>Buscar atualizações</button></div>';}
 else if(kind==='aparencia'){h='<h3>Aparência e texto</h3><div class="prot">Tema do aplicativo</div><div class="raw" style="margin-top:2rem">Escuro (padrão)\nTamanho do texto: 100%</div>';}
-else if(kind==='provedor'){h='<h3>Gerenciar Provedor</h3><div class="prot">'+esc(m.provedor||'PROVEDOR DEMO TELECOM')+'</div><div class="raw" style="margin-top:2rem">Servidor: http://sgp.exemplo.com.br:8000\nUsuário: '+esc(String(m.usuario||'demo'))+'</div>';}
-else{h='<h3>Gerenciar Perfis</h3><div class="prot">Perfis salvos</div><div class="raw" style="margin-top:2rem">'+esc(String(m.usuario||'demo'))+' · '+esc(m.provedor||'PROVEDOR DEMO TELECOM')+'</div>';}
+else if(kind==='provedor'){h='<h3>Gerenciar Provedor</h3><div class="prot">'+esc(m.provedor||'TESTE PROVEDOR')+'</div><div class="raw" style="margin-top:2rem">Servidor: http://teste.exemplo.com.br:8000\nUsuário: '+esc(String(m.usuario||'teste'))+'</div>';}
+else{h='<h3>Gerenciar Perfis</h3><div class="prot">Perfis salvos</div><div class="raw" style="margin-top:2rem">'+esc(String(m.usuario||'teste'))+' · '+esc(m.provedor||'TESTE PROVEDOR')+'</div>';}
 h+='<div class="acts"><span data-close>Fechar</span></div>';
 document.getElementById('dlg').innerHTML=h;document.getElementById('dlgwrap').classList.add('on')}
 var MP={cen:{lat:-19.4638841,lng:-42.5370374},z:13,ordens:[],me:null,drag:null,pinch:null,ready:false};var MP_PTR={};window.MP=MP;
@@ -1463,7 +1463,7 @@ function renderNotif(){var L=notifEventos(),h='',un=L.filter(function(x){return 
  var nb=document.getElementById('notifBody');nb.classList.remove('refreshing');nb.innerHTML=h||'<div class="empty">Sem notificações.</div>';
  var vn=document.getElementById('notifRefresh');if(vn)vn.onclick=notifAtualizar;
  var b=document.getElementById('notifBadge');if(b){b.textContent=un>99?'99+':String(un);b.style.display=un?'':'none'}}function renderDrawer(){var m=DB.meta||{};
-var h='<div class="who"><div class="avatar">'+esc((m.nome||'T').charAt(0))+'</div><div class="whotx"><b>'+esc(String(m.usuario||'demo'))+'</b></div></div><div class="dsep"></div>';
+var h='<div class="who"><div class="avatar">'+esc((m.nome||'T').charAt(0))+'</div><div class="whotx"><b>'+esc(String(m.usuario||'teste'))+'</b></div></div><div class="dsep"></div>';
 var v=[['people','Cliente','cliente'],['assignment','Ordem de Serviço','orders'],['book_map','Mapa','mapa'],['person_outline','Radius Log','radius'],['inventory','Estoque','stock'],['speed_gauge','Teste de Velocidade','speed'],['div'],['edit','Aparência e texto','aparencia'],['div'],['history','Changelog','changelog'],['info','Sobre','sobre']];
 v.forEach(function(x){if(x[0]==='div')return h+='<div class="dsep"></div>';
 h+='<div class="ditem" data-go="'+x[2]+'">'+ic(x[0],'2.8rem')+x[1]+'</div>'});

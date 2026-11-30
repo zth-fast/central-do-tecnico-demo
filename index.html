@@ -28,7 +28,7 @@ img{max-width:100%;display:block}
 .hero{position:relative;overflow:hidden;padding:66px 0 34px}
 .hero:before{content:"";position:absolute;inset:-30% -10% auto 30%;height:680px;background:radial-gradient(50% 50% at 50% 50%,rgba(249,115,22,.16),transparent 70%);pointer-events:none}
 .hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 60% at 60% 20%,#000 20%,transparent 75%);pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:64px;align-items:center}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 396px;gap:64px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.14em;color:#C6CED8;border:1px solid var(--border);border-radius:999px;padding:6px 11px;background:rgba(23,26,31,.7)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(34,197,94,.14)}
 h1{font-size:clamp(33px,4.4vw,68px);line-height:1.04;letter-spacing:-.02em;margin:20px 0 16px;font-weight:800}
@@ -43,7 +43,7 @@ h1 em{font-style:normal;color:var(--orange)}
 .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:12.5px;color:var(--muted)}
 .meta span{display:inline-flex;align-items:center;gap:7px}
 .meta svg{color:#7D8795}
-.stage{display:flex;justify-content:center;position:relative}
+.stage{display:flex;justify-content:flex-end;position:relative}
 .stage:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.22),transparent 65%);filter:blur(28px);top:12%;z-index:0}
 .stageInner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:12px}
 .device{position:relative;width:396px;height:min(780px,72vh);background:#05070A;border:9px solid #1C2129;border-radius:46px;box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px #333A44;overflow:hidden}
@@ -93,6 +93,8 @@ footer a:hover{color:var(--text)}
 #toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);background:#1D222A;border:1px solid #3A424D;color:var(--text);padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;pointer-events:none;transition:.2s ease;z-index:60}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-width:960px){
+.hero .wrap{grid-template-columns:1fr}
+.stage{justify-content:center}
 .device iframe{pointer-events:none}
 .tap{display:flex}
 .hero{padding:40px 0 20px}
@@ -146,7 +148,7 @@ section{padding:48px 0}
     <div class="meta">
       <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg> Feito para celular</span>
       <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg> Dados 100% fictícios</span>
-      <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Login: demo / demo</span>
+      <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Login: teste / teste</span>
     </div>
   </div>
   <div class="stage">
@@ -209,7 +211,7 @@ section{padding:48px 0}
   </div>
   <div class="steps">
     <div class="step"><h3>Abra a demonstração</h3><p>Toque em <b>Abrir demonstração</b> ou use o celular apontado para este link. O app ocupa a tela inteira.</p></div>
-    <div class="step"><h3>Entre com demo / demo</h3><p>O acesso é local. Se preferir, os campos já estão preenchidos: só toque em <b>Acessar</b>.</p></div>
+    <div class="step"><h3>Entre com teste / teste</h3><p>O acesso é local. Se preferir, os campos já estão preenchidos: só toque em <b>Acessar</b>.</p></div>
     <div class="step"><h3>Navegue pelas telas</h3><p>Use o menu para ordens, estoque, mapa, teste de velocidade e changelog. Nada é salvo em servidor.</p></div>
   </div>
 </div></section>
